@@ -1,0 +1,39 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+
+# State data (DO NOT COMMIT)
+bie-state/
+bie-state-*/
+bie-devnet-state/
+bie-usdt-node/
+data/chain_db/
+*.sst
+*.log
+LOCK
+CURRENT
+IDENTITY
+MANIFEST-*
+OPTIONS-*
+
+# Genesis with private keys
+genesis.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.*
+
